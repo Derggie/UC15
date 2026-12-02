@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Ficha de Cadastro de Candidato</h2>
+
+    <img src="images/fundo-isometrico-de-vaga-de-emprego-com-candidatos-e-empregadores-olhando-para-ilustracao-vetorial-de-folha-de-curriculo_1284-81716.jpg" alt="Vagas de Emprego" width="300">
+
+    <form action="">
+        <h3>1. Dados Pessoais</h3>
+        <label for="">Nome Completo: </label>
+        <input type="text" required>
+
+        <p>
+        <label for="">E-Mail: </label>
+        <input type="email" required>
+        </p>
+
+        <p>
+        <label for="">Telefone: </label>
+        <input type="tel">
+        </p>
+
+        <p>
+        <label for="">Data de Nascimento: </label>
+        <input type="date">
+        </p>
+
+        <p>
+        <label for="">CPF: </label>
+        <input type="text" placeholder="000.000.000-00">
+        </p>
+
+        <p>
+        <label for="">Endereço: </label>
+        <input type="text">
+        </p>
+
+        <h2>2. Vaga Desejada</h2>
+
+        <label for="">Cargo Pretendido: </label>
+        <select name="" id="" required>
+            <option value=""> Selecione uma vaga</option>
+            <option value="">RH</option>
+            <option value="">Recepcionista</option>
+            <option value="">Administrador</option>
+            <option value="">Professor</option>
+            <option value="">Palestrante</option>
+        </select>
+
+        <p>
+        <label for="">Pretensão Salarial</label>
+        <input type="number">
+        </p>
+
+        <h3>3. Experiência Proficional</h3>
+        <label for="">Já trabalhou ateriormente?</label>
+        <input type="radio" name="Experiência" value="Sim">
+        Sim
+        <input type="radio" name="Experiência" value="Não">
+        Não
+
+        <p>
+        <label for="">Quantos anos de experiência? </label>
+        <input type="number" min="0" max="50">
+        </p>
+
+        <h3>4. Disponibilidade</h3>
+
+        <p>
+        <label for="">Qual sua periodo de disponibilidade? </label>
+        <p></p>
+        <input type="checkbox" name="periodo" value="Manhã">
+        Manhã
+        <input type="checkbox" name="periodo" value="Tarde">
+        Tarde
+        <input type="checkbox" name="periodo" value="Noite">
+        Noite
+        </p>
+
+        <p>
+        <label for="">Informe sua disponibilidade de presença: </label>
+        <p></p>
+        <input type="checkbox" name="presença" value="Presencial">
+        Presencial
+        <input type="checkbox" name="presença" value="Remota">
+        Remota
+        <input type="checkbox" name="presença" value="Híbrida">
+        Híbrida
+        </p>
+
+        <p>
+        <label for="">Quando você poderia começar? </label>
+        <input type="date">
+        </p>
+
+        <h3>5. Informações Adicionais</h3>
+
+        <label for="">Conte um pouco sobre você: </label>
+        <p></p>
+        <textarea rows="5" cols="40" placeholder="Escreva aqui..."></textarea>
+
+        <p>
+        <label for="">Qual sua escolaridade? </label>
+        <p></p>
+        <input type="radio" name="escolaridade" value="Ensino Fundamental Incompleto">
+        Ensino Fundamental Incompleto
+        <input type="radio" name="escolaridade" value="Ensino Fundamental Completo">
+        Ensino Fundamental Completo
+        <input type="radio" name="escolaridade" value="Ensino Médio Incompleto">
+        Ensino Médio Incompleto
+        <input type="radio" name="escolaridade" value="Ensino Médio Completo">
+        Ensino Médio Completo
+        </p>
+
+        <p>
+        <label for="">Informe seu perdil do Linkedin: </label>
+        <input type="text">
+        </p>
+
+        <p>
+        <label for="">Envie seu currículo (formato PDF): </label>
+        <input type="file" accept=".pdf">
+        </p>
+
+        <input type="submit" value="Cadidatar-se">
+    </form>
+</body>
+</html>
